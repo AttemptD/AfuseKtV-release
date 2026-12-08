@@ -28,13 +28,16 @@
 <a href="https://c.fakamiao.top/shopDetail/aac86t">购买订阅</a> .<br>
 
 <div>
- <img width="973" alt="截屏2024-08-07 14 26 02" src="https://github.com/user-attachments/assets/841d2cff-c45b-4da6-9c4e-2799d2432ad4">
-<img width="970" alt="截屏2024-08-07 14 25 39" src="https://github.com/user-attachments/assets/2842a2c2-955d-42e2-b44f-7cb10576f63a">
+ <img width="973" alt="截屏2024-08-07 14 26 02" src="https://github.com/user-attachments/assets/2345bbc4-a586-4f8c-bf89-eaea01f349bd">
+ 
+<img width="970" alt="截屏2024-08-07 14 25 39" src="https://github.com/user-attachments/assets/7a8010e4-586d-4fb5-a666-769801e305c5">
+
+ <img width="974" alt="截屏2024-08-07 14 25 08" src="https://github.com/user-attachments/assets/0c809fd2-eaa4-4e36-b149-a5d71dee9ccc">
+
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4292bb88-4a47-44c6-a5e3-f00cec42ae8e" />
+
 </div>
 
-<div >
- <img width="974" alt="截屏2024-08-07 14 25 08" src="https://github.com/user-attachments/assets/16ec8528-e1c7-4dac-aa46-106f63be9be8">
-</div>
 
 
 
