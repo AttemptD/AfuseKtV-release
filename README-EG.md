@@ -1,13 +1,16 @@
 <h1 align="center">AfuseKt TV</h1>
-<p align="center">Browse your media library and play videos on your Android TV or TV box.</p>
+<p align="center">Organize your own media and pick up where you left off on the big screen.</p>
 <p align="center">
   <a href="https://github.com/AttemptD/AfuseKtV-release/releases/latest"><strong>Download APK</strong></a> ·
   <a href="https://github.com/AttemptD/AfuseKtV-release/releases">All releases</a> ·
+  <a href="https://www.afusekt.cn/AfuseKt/">Official website</a> ·
   <a href="https://www.afusekt.cn/AfuseKt/InstructionsForUse/">User guide (Chinese)</a> ·
   <a href="./README.md">简体中文</a>
 </p>
 
 > This is the official APK release repository for AfuseKt TV. It does not contain the app’s source code. The latest GitHub release may be a beta; check the version label before installing.
+
+<p align="center"><img width="880" src="https://www.afusekt.cn/AfuseKt/img/hero/android-tv.webp" alt="AfuseKt TV local media library home screen"></p>
 
 ## Download and install
 
@@ -23,6 +26,14 @@
 
 Older ARM APKs bundled both ABIs. If an older ARM build installed but a new one does not, check your system ABI and try the v7a APK if it is 32-bit. The legacy Android 5 builds are in the 2.x series; check the release notes for your chosen version.
 
+## From library to playback
+
+- **Keep your library organized**: Add folders to separate movies, TV series, and documentaries.
+- **Browse by poster**: Matched titles can show artwork, ratings, and cast information. Browse TV series by season and episode.
+- **Pick up where you left off**: Enable progress sync to resume playback on supported devices.
+
+To get started, open **Library** in the [AfuseKt Android phone app](https://github.com/AttemptD/AfuseKt-release), tap **+**, and add a media server, cloud drive, or file location. You can then sync the library to your TV. AfuseKt organizes and plays personal media you can access; it does not provide movies or TV shows.
+
 ## Media and playback
 
 | What you want to do | Options |
@@ -33,7 +44,7 @@ Older ARM APKs bundled both ABIs. If an older ARM build installed but a new one 
 | Browse your library on TV | Browse posters and metadata, or sync an existing library from the [AfuseKt Android phone app](https://github.com/AttemptD/AfuseKt-release). |
 | Choose a playback engine | ExoPlayer, MPV or VLC, depending on the installed version. ISO, Dolby and HDR playback depend on the media, player and device. |
 
-## Screenshots
+## More screenshots
 
 <p align="center">
   <img width="48%" alt="AfuseKt TV interface screenshot 1" src="https://github.com/user-attachments/assets/2345bbc4-a586-4f8c-bf89-eaea01f349bd">
@@ -44,8 +55,14 @@ Older ARM APKs bundled both ABIs. If an older ARM build installed but a new one 
   <img width="48%" alt="AfuseKt TV interface screenshot 4" src="https://github.com/user-attachments/assets/4292bb88-4a47-44c6-a5e3-f00cec42ae8e">
 </p>
 
+## Frequently asked questions
+
+**Why can I see the poster but not play the video?** Artwork and descriptions are metadata, not playable sources. Check that the original file is still in your library and that the TV can access it.
+
+**What if an in-app update fails?** Check the Android system ABI, then download the matching APK from Releases. The ARM label on older APKs is not enough to identify the right build.
+
 ## Help and feedback
 
-- **Setup:** [User guide (Chinese)](https://www.afusekt.cn/AfuseKt/InstructionsForUse/) · [AfuseKt for Android phones](https://github.com/AttemptD/AfuseKt-release)
+- **Setup:** [User guide (Chinese)](https://www.afusekt.cn/AfuseKt/InstructionsForUse/) · [Support center](https://www.afusekt.cn/AfuseKt/support/) · [AfuseKt for Android phones](https://github.com/AttemptD/AfuseKt-release)
 - **Community and support:** [Official Telegram group](https://t.me/PayForAfusekt). For a bug report, include the app version, TV or box model, Android version, and steps to reproduce it. For playback issues, also include the player engine if known. Please don’t post passwords or access tokens.
 - **Subscription:** [Purchase a subscription](https://c.fakamiao.top/shopDetail/aac86t)
