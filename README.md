@@ -1,4 +1,6 @@
+<p align="center"><img width="88" src="https://github.com/user-attachments/assets/e9b4d86b-6ce8-4550-bde2-bdf9a3818644" alt="AfuseKt"></p>
 <h1 align="center">AfuseKt TV</h1>
+<p align="center"><strong>安卓手机 · 安卓电视 · iPhone/iPad · Mac · Apple TV · Windows</strong></p>
 <p align="center">在安卓电视和电视盒子上把本地、NAS 和云端影片整理成自己的片库，在大屏上接着看。</p>
 <p align="center">
   <a href="https://github.com/AttemptD/AfuseKtV-release/releases/latest"><strong>下载 APK</strong></a> ·
@@ -60,6 +62,17 @@
 **看得到海报，为什么不能播？** 海报和简介是影片资料，不代表片源已经可用。先确认原文件仍在资源库的对应位置，并且电视能访问它。
 
 **从网上更新失败怎么办？** 先核对 Android 系统 ABI，再从发布页手动下载对应 APK；不要只按旧安装包的 ARM 文件名判断。
+
+## 其他平台与下载
+
+| 平台 | 下载入口 |
+| --- | --- |
+| 安卓手机 | [GitHub 版本列表](https://github.com/AttemptD/AfuseKt-release/releases) · [最新 APK](https://github.com/AttemptD/AfuseKt-release/releases/latest) |
+| 安卓电视及电视盒子 | [AfuseKt TV 发布仓库](https://github.com/AttemptD/AfuseKtV-release) |
+| 苹果端 | [iPhone 和 iPad](https://apps.apple.com/app/afusekt/id6760249287?platform=iphone) · [Mac](https://apps.apple.com/app/afusekt/id6760249287?platform=mac) · [Apple TV](https://apps.apple.com/app/afusekt/id6760249287?platform=tv) |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9p3kjz64cjmz) · [GitHub](https://github.com/AttemptD/Afusekt-Desktop) |
+
+各平台支持的功能和片源以对应客户端为准，也可以到 [官网](https://www.afusekt.cn/AfuseKt/) 查看多端界面。
 
 ## 帮助与反馈
 
