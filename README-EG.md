@@ -1,4 +1,6 @@
+<p align="center"><img width="88" src="https://github.com/user-attachments/assets/e9b4d86b-6ce8-4550-bde2-bdf9a3818644" alt="AfuseKt"></p>
 <h1 align="center">AfuseKt TV</h1>
+<p align="center"><strong>Android phone · Android TV · iPhone/iPad · Mac · Apple TV · Windows</strong></p>
 <p align="center">Organize your own media and pick up where you left off on the big screen.</p>
 <p align="center">
   <a href="https://github.com/AttemptD/AfuseKtV-release/releases/latest"><strong>Download APK</strong></a> ·
@@ -60,6 +62,17 @@ To get started, open **Library** in the [AfuseKt Android phone app](https://gith
 **Why can I see the poster but not play the video?** Artwork and descriptions are metadata, not playable sources. Check that the original file is still in your library and that the TV can access it.
 
 **What if an in-app update fails?** Check the Android system ABI, then download the matching APK from Releases. The ARM label on older APKs is not enough to identify the right build.
+
+## Download by platform
+
+| Platform | Where to download |
+| --- | --- |
+| Android phone | [GitHub Releases](https://github.com/AttemptD/AfuseKt-release/releases) · [Latest APK](https://github.com/AttemptD/AfuseKt-release/releases/latest) |
+| Android TV and TV boxes | [AfuseKt TV on GitHub](https://github.com/AttemptD/AfuseKtV-release) |
+| Apple | [iPhone and iPad](https://apps.apple.com/app/afusekt/id6760249287?platform=iphone) · [Mac](https://apps.apple.com/app/afusekt/id6760249287?platform=mac) · [Apple TV](https://apps.apple.com/app/afusekt/id6760249287?platform=tv) |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9p3kjz64cjmz) · [GitHub](https://github.com/AttemptD/Afusekt-Desktop) |
+
+Features and supported sources vary by platform. For an overview, see the [official website](https://www.afusekt.cn/AfuseKt/).
 
 ## Help and feedback
 
